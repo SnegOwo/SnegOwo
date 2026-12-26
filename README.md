@@ -20,7 +20,7 @@ Belgian developer, AI enthusiast and technology lover.
 ## ✨ Featured
 
 <table>
-  <tr>
+  <tbody><tr>
     <td width="120" align="center" valign="middle">
       <img src="https://raw.githubusercontent.com/SnegOwo/hiemal/main/assets/images/hiemal-otaku-logo.png" width="110" alt="Hiemal logo" />
     </td>
@@ -37,9 +37,9 @@ Belgian developer, AI enthusiast and technology lover.
       </p>
       <p>📱 <a href="https://github.com/SnegOwo/hiemal/releases/latest">Get the latest APK</a> · <a href="https://hiemal.vercel.app/">Visit the website</a></p>
     </td>
-  </tr>
-  <tr>
-    <td width="120" valign="top">
+  </tr></tbody>
+  <tbody><tr>
+    <td width="120" align="center" valign="middle">
       <img src="https://raw.githubusercontent.com/SnegOwo/Better-Brush/master/assets/icons/LogoBetterBrush.png" width="110" alt="Better-Brush logo" />
     </td>
     <td valign="top">
@@ -55,7 +55,7 @@ Belgian developer, AI enthusiast and technology lover.
       </p>
       <p>🎬 <a href="https://www.youtube.com/playlist?list=PLEmNRCGk7DI0">Watch the walkthrough playlist</a></p>
     </td>
-  </tr>
+  </tr></tbody>
 </table>
 
 ## 📊 Activity
