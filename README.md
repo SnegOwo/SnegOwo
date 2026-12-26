@@ -21,7 +21,7 @@ Belgian developer, AI enthusiast and technology lover.
 
 <table>
   <tr>
-    <td width="120" valign="top">
+    <td width="120" align="center" valign="middle">
       <img src="https://raw.githubusercontent.com/SnegOwo/hiemal/main/assets/images/hiemal-otaku-logo.png" width="110" alt="Hiemal logo" />
     </td>
     <td valign="top">
