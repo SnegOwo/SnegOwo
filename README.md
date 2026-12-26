@@ -22,6 +22,24 @@ Belgian developer, AI enthusiast and technology lover.
 <table>
   <tr>
     <td width="120" valign="top">
+      <img src="https://raw.githubusercontent.com/SnegOwo/hiemal/main/assets/images/hiemal-otaku-logo.png" width="110" alt="Hiemal logo" />
+    </td>
+    <td valign="top">
+      <h3><a href="https://github.com/SnegOwo/hiemal">Hiemal</a></h3>
+      <p>
+        A quiet, monochrome <b>anime &amp; manga tracker</b> for Android.<br/>
+        MyAnimeList first, optional AniList sync, local profiles &amp; home-screen widgets.
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
+        <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
+        <img src="https://img.shields.io/badge/Local-no%20account-success?style=flat-square" alt="Local, no account" />
+      </p>
+      <p>📱 <a href="https://github.com/SnegOwo/hiemal/releases/latest">Get the latest APK</a> · <a href="https://hiemal.vercel.app/">Visit the website</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="120" valign="top">
       <img src="https://raw.githubusercontent.com/SnegOwo/Better-Brush/master/assets/icons/LogoBetterBrush.png" width="110" alt="Better-Brush logo" />
     </td>
     <td valign="top">
